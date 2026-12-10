@@ -1,0 +1,16 @@
+### IntelliJ IDEA ###
+out/
+.idea/
+*.iml
+.run/
+
+### Kotlin ###
+.kotlin
+
+### Data uji lokal ###
+input/
+agenda_tugas_tp6.txt
+
+### Sistem operasi ###
+.DS_Store
+Thumbs.db
