@@ -1,3 +1,4 @@
 fun main() {
-    println("Proyek TP6 siap digunakan")
+    val namaProyek = "Agenda Tugas Siswa"
+    println("Nama proyek: $namaProyek")
 }
