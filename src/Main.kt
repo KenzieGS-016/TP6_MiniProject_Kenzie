@@ -1,5 +1,8 @@
+import java.io.File
+
 fun main() {
-    val daftar = mutableListOf<Tugas>()
+    val file = File("agenda_tugas_tp6.txt")
+    val daftar = Penyimpanan.muat(file)
     val service = TugasService(daftar)
     var pilihan: Int
 
@@ -9,6 +12,7 @@ fun main() {
         println("2. Tampilkan tugas")
         println("3. Cari tugas")
         println("4. Ubah status")
+        println("5. Simpan data")
         println("0. Keluar")
         print("Pilihan: ")
         pilihan = readln().toIntOrNull() ?: -1
@@ -33,7 +37,14 @@ fun main() {
                 println(if (service.ubahStatus(readln()))
                     "Status diubah" else "Tugas tidak ditemukan")
             }
-            0 -> println("Program selesai")
+            5 -> {
+                Penyimpanan.simpan(file, daftar)
+                println("Data disimpan")
+            }
+            0 -> {
+                Penyimpanan.simpan(file, daftar)
+                println("Program selesai")
+            }
             else -> println("Pilihan tidak tersedia")
         }
     } while (pilihan != 0)
