@@ -1,6 +1,7 @@
 # Agenda Tugas Siswa (TP6_MiniProject_Kenzie)
 
-Nama siswa: Kenzie XI TIP 3
+Nama siswa: Kenzie Gavrila Simanjutak
+Kelas: XI TIP 3
 
 ## Latar Belakang dan Masalah
 Siswa sering lupa tugas sekolah karena catatan tersebar di buku, chat, dan ingatan.
